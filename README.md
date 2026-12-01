@@ -58,7 +58,7 @@ mkdir -p ~/.claude/skills
 cp -r /tmp/ekos-skills/skills/ekos-leads ~/.claude/skills/
 ```
 
-Then ask your agent "Find me leads" and follow the one link it gives you. Your first five leads are free, and you need no other API keys. Details in the [Ekos Leads README](skills/ekos-leads).
+Then ask your agent "Find me leads" and follow the one link it gives you. You start with 10 free credits, and you need no other API keys. Details in the [Ekos Leads README](skills/ekos-leads).
 
 ### The full collection
 
