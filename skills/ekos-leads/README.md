@@ -42,7 +42,7 @@ Ask your agent "Find me leads". It connects you:
 - **Claude (claude.ai or desktop):** Customize, Connectors, **Add**, **Add custom connector**, paste `https://app.ekoslabs.com/mcp`, **Connect**.
 - **ChatGPT, Grok, Grok Bot, Codex, Cursor, OpenClaw:** the agent gives you the two or three steps for your app.
 
-Then sign in to Ekos with your email and press **Allow**. Signing in creates your account. Your agent sets up your brief in the chat (what you sell, who buys it, where) and starts your 5 free leads. No API key, nothing to paste back.
+Then sign in to Ekos with your email and press **Allow**. Signing in creates your account. Your agent sets up your brief in the chat (what you sell, who buys it, where) and starts your first leads, paid from your 10 free credits. No API key, nothing to paste back.
 
 Step-by-step pictures for every app: [app.ekoslabs.com/app/agent](https://app.ekoslabs.com/app/agent).
 
@@ -50,7 +50,7 @@ Step-by-step pictures for every app: [app.ekoslabs.com/app/agent](https://app.ek
 
 | | |
 | --- | --- |
-| First 5 leads | Free |
+| To start | 10 free credits, no card |
 | More leads | From credits you top up (from $39). 1 credit = $1 |
 | Connecting LinkedIn | Free |
 | Monthly fee | None |
